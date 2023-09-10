@@ -8,6 +8,6 @@ En la página principal de la aplicación web se pueden encontrar 5 secciones: I
 
 A continuación se presentan 3 secciones adicionales para esta Wiki con el propósito de ayudar al entendimiento del código escrito para la aplicación: 
 
-## Entregable
-## Guía de estilo de programación
-## Reglas de programación
+## [Entregable](https://github.com/DiegoMuneraT/ClothStore/wiki/Entregable)
+## [Guía de estilo de programación] (https://github.com/DiegoMuneraT/ClothStore/wiki/Guia)
+## [Reglas de programación] (https://github.com/DiegoMuneraT/ClothStore/wiki/Reglas) 
