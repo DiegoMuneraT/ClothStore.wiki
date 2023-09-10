@@ -11,3 +11,5 @@ A continuación se presentan 3 secciones adicionales para esta Wiki con el prop�
 ## [Entregable](https://github.com/DiegoMuneraT/ClothStore/wiki/Entregable)
 ## [Guía de estilo de programación](https://github.com/DiegoMuneraT/ClothStore/wiki/Gu%C3%ADa-de-estilo-de-programaci%C3%B3n)
 ## [Reglas de programación](https://github.com/DiegoMuneraT/ClothStore/wiki/Reglas-de-programaci%C3%B3n)
+
+Desarrollado por: Diego, Jairo y Daniel
