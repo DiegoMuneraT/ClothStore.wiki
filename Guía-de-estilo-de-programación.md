@@ -1,1 +1,1 @@
-Definición de la guía de estilo de programación
+# Definición de la guía de estilo de programación
